@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Zalak Hirpara: product support, onboarding, and customer success specialist with 4+ years in SaaS at Zoom, Shopify, and TouchBistro.">
+<title>Zalak Hirpara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a professional profile a recruiter scans in seconds
+   IDEA a support control room: one dominant readout, a career shown as stacked lanes
+   PICTURE lanes at true time scale, Jan 2021 to Oct 2026, one per role with its result
+   COLOUR white ground, steel #d5dbe0 panels, near black ink, alarm red accent; night #16191c
+   TYPE Inter Tight 600 display + Inter text
+   LAYOUT laptop: readout column 40% left, lanes 60% right; phone: title, readout, lanes stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--ink:light-dark(#0d0f11,#eef1f3);--mute:light-dark(#47505a,#aab3bb);--panel:light-dark(#d5dbe0,#262b30);--soft:light-dark(#eef1f3,#1e2226);--line:light-dark(#b7c0c8,#3a4148);--red:light-dark(#d4190e,#ff5246);--bar:light-dark(#0d0f11,#e9edf0);--inv:light-dark(#ffffff,#0d0f11)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0}
+h2{font-size:clamp(26px,3.2vw,36px);max-width:22ch}
+h3{font-size:19px;line-height:1.25}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;padding-block:14px;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .2s}
+nav.stuck{border-bottom-color:var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px}
+.brand{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:18px;text-decoration:none}
+.links{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
+.links a{text-decoration:none;color:var(--mute);background:linear-gradient(var(--red),var(--red)) 0 100%/0 2px no-repeat;transition:background-size .25s,color .2s;padding-bottom:2px}
+.links a:hover,.links a:focus-visible,.links a.on{color:var(--ink);background-size:100% 2px}
+.hero{display:grid;gap:clamp(20px,3vw,36px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,4fr) minmax(0,6fr);align-items:stretch}}
+.intro h1{font-size:clamp(38px,5vw,52px)}
+.role{font-size:19px;font-weight:500;margin-top:10px}
+.lede{color:var(--mute);margin-top:14px;max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink);transition:transform .15s}
+.btn.main{background:var(--ink);color:var(--inv)}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.btn .arr{transition:transform .2s}
+.btn:hover .arr{transform:translateX(3px)}
+.readout{background:var(--panel);border-radius:10px;padding:22px 22px 18px;margin-top:26px}
+.big{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.big b{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:clamp(64px,8vw,92px);line-height:.9;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.big span{font-size:15px;max-width:20ch;padding-bottom:6px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:8px;vertical-align:1px}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+.minis b{display:block;font-family:"Inter Tight",sans-serif;font-size:28px;line-height:1.1;white-space:nowrap;font-variant-numeric:tabular-nums}
+.minis span{font-size:13px;color:var(--mute);display:block;line-height:1.35}
+.lanes{background:var(--soft);border-radius:10px;padding:22px;display:flex;flex-direction:column}
+.lanes h2{font-size:clamp(22px,2.4vw,28px);max-width:none}
+.lanes .sub{color:var(--mute);font-size:15px;margin-top:6px}
+.rows{margin-top:18px;display:flex;flex-direction:column;gap:8px;flex:1;justify-content:space-between}
+.lane{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;text-decoration:none;padding:6px 8px;margin:0 -8px;border-radius:8px;transition:opacity .2s,background .2s}
+@media(min-width:600px){.lane{grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:16px;align-items:center}}
+.rows:hover .lane:not(:hover){opacity:.45}
+.lane:hover,.lane:focus-visible{background:var(--bg);outline:none}
+.lane:hover .seg,.lane:focus-visible .seg{background:var(--red)}
+.lab b{display:block;font-size:15px}
+.lab span{display:block;font-size:13px;color:var(--mute);line-height:1.35}
+.lab em{display:block;font-style:normal;font-size:13px;font-weight:600;line-height:1.35}
+.track{position:relative;height:22px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/70*12 - 1px),var(--line) calc(100%/70*12 - 1px) calc(100%/70*12))}
+.seg{position:absolute;top:3px;bottom:3px;border-radius:3px;background:var(--bar);transform-origin:left center;transition:background .2s}
+.seg.now{background:var(--red)}
+.axis{position:relative;height:18px;font-size:13px;color:var(--mute);margin-top:6px}
+.axis span{position:absolute;white-space:nowrap}
+@media(min-width:600px){.axis{margin-left:256px}}
+.cases{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:22px}
+@media(min-width:720px){.cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.case{border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:12px;background:var(--bg);transition:transform .2s,border-color .2s}
+.case:hover{transform:translateY(-3px);border-color:var(--ink)}
+.tag{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute)}
+.tag i{font-style:normal;color:var(--red);font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+.tag i svg{width:14px;height:14px}
+.tag i path{stroke-dasharray:20;stroke-dashoffset:0}
+.case:hover .tag i path{animation:tick .5s ease-out}
+@keyframes tick{from{stroke-dashoffset:20}to{stroke-dashoffset:0}}
+.case dl{margin:0;display:grid;gap:10px}
+.case dt{font-size:13px;font-weight:600}
+.case dd{margin:2px 0 0;font-size:15px;color:var(--mute)}
+.soft{background:var(--soft)}
+.jobs{margin-top:22px;border-top:1px solid var(--line)}
+.job{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:18px 10px;margin:0 -10px;border-bottom:1px solid var(--line);border-radius:6px;transition:background .6s}
+@media(min-width:720px){.job{grid-template-columns:minmax(0,17em) minmax(0,1fr);gap:28px}}
+.job:target,.job.flash{background:var(--soft)}
+.job .when{font-size:13px;color:var(--mute);white-space:nowrap}
+.job ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:15px}
+.skills{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:22px}
+@media(min-width:720px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.skill{background:var(--panel);border-radius:10px;padding:18px;display:flex;flex-direction:column}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips button{font:inherit;font-size:14px;background:var(--bg);color:var(--ink);border:1px solid transparent;border-radius:4px;padding:4px 10px;min-height:32px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.chips button:hover{border-color:var(--ink)}
+.chips button:focus-visible{outline:2px solid var(--red);outline-offset:1px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--inv)}
+.where{margin-top:auto;padding-top:12px;font-size:14px;color:var(--mute);min-height:2.6em}
+.where b{color:var(--ink)}
+.hint{color:var(--mute);font-size:15px;margin-top:6px}
+.creds{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:28px}
+@media(min-width:720px){.creds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.creds ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px;font-size:15px}
+.creds li span{display:block;font-size:13px;color:var(--mute)}
+.contact{background:var(--ink);color:var(--inv)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:center}
+@media(min-width:720px){.contact .wrap{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}}
+.contact p{opacity:.8;margin-top:10px;max-width:52ch}
+.contact .btn{border-color:var(--inv);background:var(--inv);color:var(--ink);justify-self:start}
+.contact small{display:block;margin-top:10px;font-size:13px;opacity:.75;overflow-wrap:anywhere}
+footer{font-size:13px;color:var(--mute);padding-block:18px}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--red) 55%,transparent)}80%,100%{box-shadow:0 0 0 9px transparent}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.seg{animation:grow .9s cubic-bezier(.2,.7,.2,1) both}.dot{animation:ping 2.4s ease-out infinite}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.case:hover{transform:none}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<nav class="band" id="nav"><div class="wrap">
+  <a class="brand" href="#top">Zalak Hirpara</a>
+  <div class="links"><a href="#cases">Problems solved</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header class="band" id="top"><div class="wrap hero">
+  <div class="intro">
+    <h1>Zalak Hirpara</h1>
+    <p class="role">Product support, onboarding, and customer success</p>
+    <p class="lede">I help customers get unstuck, find the real cause behind a problem, and turn what I learn into clearer documentation and better product. 4+ years in SaaS at Zoom, Shopify, and TouchBistro.</p>
+    <div class="btns">
+      <a class="btn main" href="https://www.linkedin.com/in/zalakhirpara">View my LinkedIn</a>
+      <a class="btn" href="#cases">See problems I've solved <span class="arr">&rarr;</span></a>
+    </div>
+    <div class="readout">
+      <div class="big"><b data-count="90" data-suf="%">90%</b><span><span class="dot"></span>weekly CSAT across 1,000+ customer conversations at Zoom</span></div>
+      <div class="minis">
+        <div><b data-count="95" data-suf="%">95%</b><span>first contact resolution for 200+ clients</span></div>
+        <div><b data-count="50" data-suf="+">50+</b><span>restaurants taken live</span></div>
+        <div><b data-count="35" data-suf="%">35%</b><span>team efficiency gain from my documentation library</span></div>
+      </div>
+    </div>
+  </div>
+  <section class="lanes" aria-label="Career timeline">
+    <h2>5+ years with customers, 4+ in SaaS support</h2>
+    <p class="sub">Each lane is a role, drawn to its real length. Select one to jump to the details.</p>
+    <div class="rows" id="rows"></div>
+    <div class="axis" id="axis"></div>
+  </section>
+</div></header>
+
+<section class="band soft" id="cases"><div class="wrap">
+  <h2>Problems I've solved</h2>
+  <div class="cases" id="caselist"></div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="jobs">
+    <div class="job" id="job-zoom"><div><h3>Zoom</h3><p>Product Support Engineer</p><p class="when">Apr 2026 to Oct 2026</p></div>
+      <ul><li>Resolved 1,000+ customer conversations in Intercom in six months, keeping 90% weekly CSAT.</li><li>Led weekly feature adoption webinars on Projects and Invoicing, increasing attendance by 60%.</li><li>Escalated defects through Linear with recordings and expected versus actual behaviour, then retested each fix before closing the ticket.</li></ul></div>
+    <div class="job" id="job-shopify"><div><h3>Shopify</h3><p>Product Support Specialist</p><p class="when">Jan 2025 to Mar 2026</p></div>
+      <ul><li>Served 220+ merchants by email, chat, and phone, working 3 live chats at once.</li><li>Ran discovery calls on each merchant's goals, then onboarded 4 to 5 merchants at a time by screen share.</li><li>Configured domains, DNS records, payments, and third party app integrations.</li></ul></div>
+    <div class="job" id="job-tb2"><div><h3>TouchBistro</h3><p>Product Support Specialist, Tier 2</p><p class="when">Aug 2023 to Jan 2025</p></div>
+      <ul><li>Took 50+ restaurants live, from menu setup and hardware to staff training.</li><li>Coordinated incidents by sizing customer impact, alerting developers, and confirming fixes with customers.</li><li>Mentored 15+ Tier 1 technicians on advanced troubleshooting.</li></ul></div>
+    <div class="job" id="job-tb1"><div><h3>TouchBistro</h3><p>Product Support Technician, Tier 1</p><p class="when">Apr 2022 to Jul 2023</p></div>
+      <ul><li>Achieved 95% first contact resolution for 200+ clients by phone, chat, and email.</li><li>Built a documentation library of troubleshooting workflows, improving team efficiency by 35%.</li><li>Turned recurring ticket patterns into Product feedback, influencing 5+ feature releases.</li></ul></div>
+    <div class="job" id="job-nordia"><div><h3>Nordia (Bell and Virgin Plus)</h3><p>Outbound Sales Representative</p><p class="when">Jan 2021 to Apr 2022</p></div>
+      <ul><li>Settled complaints on the first call on a monitored and scored line.</li><li>Met the renewal target for an assigned group of customers.</li><li>Retained at risk customers with upgrades and better price plans.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band soft" id="skills"><div class="wrap">
+  <h2>Skills and tools</h2>
+  <p class="hint">Select any skill to see where I used it.</p>
+  <div class="skills" id="skillgrid"></div>
+  <div class="creds">
+    <div><h3>Certifications</h3><ul>
+      <li>HubSpot Service Hub Software Certification<span>HubSpot Academy, Mar 2026</span></li>
+      <li>Human Skills in the Age of AI<span>Microsoft, Feb 2026</span></li>
+      <li>Securing Software as a Service (SaaS)<span>LinkedIn Learning, Jan 2026</span></li></ul></div>
+    <div><h3>Education</h3><ul>
+      <li>Post Graduate Diploma, Strategic Global Business Management<span>Conestoga College, Jan 2020 to Apr 2021</span></li>
+      <li>Bachelor of Commerce<span>New L.J. Commerce College, Jun 2016 to May 2019</span></li></ul></div>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <div><h2>Let's talk about your support team</h2>
+    <p>I'm open to roles in product support, onboarding, customer success, and customer training. My resume is available on request.</p></div>
+  <div><a class="btn" href="https://www.linkedin.com/in/zalakhirpara">Message me on LinkedIn <span class="arr">&rarr;</span></a>
+    <small>linkedin.com/in/zalakhirpara</small></div>
+</div></section>
+
+<footer class="band"><div class="wrap">Zalak Hirpara, 2026</div></footer>
+
+<script>
+{
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const start = 2021 * 12, total = 70;
+  const m = (y, mo) => y * 12 + mo - 1 - start;
+  const pct = (v) => (v / total * 100).toFixed(2) + '%';
+  const lanes = [
+    { id: 'job-zoom', co: 'Zoom', role: 'Product Support Engineer', res: '1,000+ conversations, 90% CSAT', a: m(2026, 4), b: m(2026, 10), now: true },
+    { id: 'job-shopify', co: 'Shopify', role: 'Product Support Specialist', res: '220+ merchants served', a: m(2025, 1), b: m(2026, 3) },
+    { id: 'job-tb2', co: 'TouchBistro', role: 'Product Support Specialist, Tier 2', res: '50+ restaurants taken live', a: m(2023, 8), b: m(2025, 1) },
+    { id: 'job-tb1', co: 'TouchBistro', role: 'Product Support Technician, Tier 1', res: '95% first contact resolution', a: m(2022, 4), b: m(2023, 7) },
+    { id: 'job-nordia', co: 'Nordia', role: 'Outbound Sales Representative', res: 'Renewal target met', a: m(2021, 1), b: m(2022, 4) },
+  ];
+  document.getElementById('rows').innerHTML = lanes.map((l, i) =>
+    `<a class="lane" href="#${l.id}" data-job="${l.id}"><div class="lab"><b>${l.co}</b><span>${l.role}</span><em>${l.res}</em></div>
+     <div class="track"><div class="seg${l.now ? ' now' : ''}" style="left:${pct(l.a)};width:${pct(l.b - l.a + 1)};animation-delay:${(4 - i) * 0.12}s"></div></div></a>`).join('');
+  document.getElementById('axis').innerHTML = [2021, 2022, 2023, 2024, 2025, 2026]
+    .map((y) => `<span style="left:${pct(m(y, 1))}">${y}</span>`).join('');
+  document.getElementById('rows').addEventListener('click', (e) => {
+    const a = e.target.closest('.lane'); if (!a) return;
+    const job = document.getElementById(a.dataset.job); if (!job) return;
+    job.classList.add('flash'); setTimeout(() => job.classList.remove('flash'), 1600);
+  });
+
+  const cases = [
+    ['API integration', 'Inventory stopped syncing with a connected app', 'Traced it to an outdated access token, a missing permission, and rate limits.', 'Inventory synced again.'],
+    ['Webhooks', 'A connected app stopped receiving orders', 'Found the webhook had been switched off after repeated timeouts, and confirmed it worked with a test tool.', 'Gave the developer the exact details to fix it.'],
+    ['Networking', 'A Wi Fi outage that kept coming back', 'Ran signal and speed tests and found the router behind concrete walls.', 'Moving the router ended the outages.'],
+    ['AI support', 'Improving answers from an AI support agent', 'Flagged inaccurate answers to the content owners and wrote new content and workflows.', 'Answers were corrected, and the agent handled more questions on its own.'],
+  ];
+  const tick = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  document.getElementById('caselist').innerHTML = cases.map(([t, h, did, res]) =>
+    `<article class="case"><div class="tag"><span>${t}</span><i>${tick}Resolved</i></div><h3>${h}</h3>
+     <dl><div><dt>What I did</dt><dd>${did}</dd></div><div><dt>Result</dt><dd>${res}</dd></div></dl></article>`).join('');
+
+  const where = {
+    'Root cause analysis': 'Zoom, Shopify, and TouchBistro', 'Issue reproduction': 'Zoom and TouchBistro', 'Admin and error logs': 'Shopify',
+    'Remote sessions': 'TouchBistro, using TeamViewer', 'macOS': 'all of my roles', 'iPad': 'TouchBistro, supporting POS setups',
+    'Access tokens': 'Shopify', 'Scopes': 'Shopify', 'Rate limits': 'Shopify', 'Webhooks': 'Shopify', 'Zapier': 'Zoom',
+    'Payment integrations': 'TouchBistro and Shopify', 'CSV imports': 'Zoom, Shopify, and TouchBistro',
+    'Discovery calls': 'Shopify', 'Go lives': 'TouchBistro, 50+ restaurants', 'Webinars': 'Zoom, weekly', 'Staff training': 'TouchBistro',
+    'Setup guides': 'Zoom', 'Loom and Scribe videos': 'Zoom', 'Intercom': 'Zoom', 'Fin': 'Zoom', 'Zendesk': 'Shopify',
+    'Salesforce': 'TouchBistro', 'Jira': 'Shopify', 'Linear': 'Zoom', 'Confluence': 'Zoom', 'TeamViewer': 'TouchBistro',
+    'HubSpot': 'certified through HubSpot Academy',
+  };
+  const skills = [
+    ['Troubleshooting', ['Root cause analysis', 'Issue reproduction', 'Admin and error logs', 'Remote sessions', 'Windows', 'macOS', 'iPad']],
+    ['APIs and integrations', ['Access tokens', 'Scopes', 'Rate limits', 'Webhooks', 'Zapier', 'Payment integrations', 'CSV imports']],
+    ['Onboarding and training', ['Discovery calls', 'Go lives', 'Webinars', 'Staff training', 'Setup guides', 'Loom and Scribe videos']],
+    ['Tools', ['Intercom', 'Fin', 'Zendesk', 'Salesforce', 'Jira', 'Linear', 'Confluence', 'TeamViewer', 'HubSpot', 'Microsoft 365', 'Google Workspace', 'ChatGPT', 'Claude']],
+  ];
+  const grid = document.getElementById('skillgrid');
+  grid.innerHTML = skills.map(([t, list], i) =>
+    `<div class="skill"><h3>${t}</h3><div class="chips">${list.map((s) => `<button type="button" id="sk-${i}-${s.replace(/\W+/g, '')}" aria-pressed="false">${s}</button>`).join('')}</div><p class="where" aria-live="polite">&nbsp;</p></div>`).join('');
+  grid.addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    const card = b.closest('.skill'), out = card.querySelector('.where');
+    const on = b.getAttribute('aria-pressed') === 'true';
+    card.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', 'false'));
+    if (on) { out.innerHTML = '&nbsp;'; return; }
+    b.setAttribute('aria-pressed', 'true');
+    const s = b.textContent, w = where[s];
+    out.textContent = '';
+    const strong = document.createElement('b'); strong.textContent = s;
+    out.append(strong, w ? `: used at ${w}.`.replace('used at all', 'used in all').replace('used at certified', 'certified').replace('certified through', 'certified through') : ': part of my everyday toolkit.');
+  });
+
+  if (!calm) {
+    document.querySelectorAll('[data-count]').forEach((el) => {
+      const end = +el.dataset.count, suf = el.dataset.suf || '', t0 = performance.now(), dur = 900;
+      const step = (t) => { const k = Math.min(1, (t - t0) / dur), e = 1 - (1 - k) ** 3; el.textContent = Math.round(end * e) + suf; if (k < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    });
+  }
+
+  const nav = document.getElementById('nav');
+  const navLinks = [...document.querySelectorAll('.links a')];
+  const onScroll = () => { nav.classList.toggle('stuck', scrollY > 8); if (scrollY < 200) navLinks.forEach((a) => a.classList.remove('on')); };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  const spy = new IntersectionObserver((ents) => {
+    ents.forEach((en) => { if (en.isIntersecting) navLinks.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id)); });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  ['cases', 'experience', 'skills', 'contact'].forEach((id) => spy.observe(document.getElementById(id)));
+}
+</script>
+
+</body>
+</html>
